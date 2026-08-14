@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CompraFácil</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav">
+        <div class="brand">CompraFácil</div>
+        <nav class="nav-links">
+          <a href="#">Ofertas</a>
+          <a href="#">Eletrônicos</a>
+          <a href="#">Casa</a>
+          <a href="#">Moda</a>
+          <a href="#">Beleza</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="ghost" id="loginBtn">Entrar</button>
+          <button class="primary" id="cartBtn">Carrinho <span id="cartCount">0</span></button>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="badge">Entrega rápida • 100% segura</span>
+          <h1>Compre tudo que você precisa em um só lugar.</h1>
+          <p>Milhares de produtos com ofertas incríveis, parcelas simples e entregas em todo o Brasil.</p>
+          <div class="search-box">
+            <input id="searchInput" type="text" placeholder="Buscar produtos, marcas, categorias..." />
+            <button id="searchBtn">Buscar</button>
+          </div>
+          <div class="chips">
+            <span>Smartphones</span>
+            <span>Casa</span>
+            <span>Esportes</span>
+            <span>Games</span>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="mini-card">
+            <span>Mês de ofertas</span>
+            <strong>até 70% OFF</strong>
+          </div>
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80" alt="Oferta" />
+        </div>
+      </div>
+    </section>
+
+    <main class="container page-content">
+      <aside class="filters-panel">
+        <h3>Filtros</h3>
+        <div>
+          <label for="categoryFilter">Categoria</label>
+          <select id="categoryFilter">
+            <option value="all">Todas</option>
+          </select>
+        </div>
+        <div>
+          <label for="sortFilter">Ordenar por</label>
+          <select id="sortFilter">
+            <option value="featured">Destaques</option>
+            <option value="newest">Novidades</option>
+            <option value="price_asc">Menor preço</option>
+            <option value="price_desc">Maior preço</option>
+            <option value="rating">Melhores avaliados</option>
+          </select>
+        </div>
+        <div class="filter-stats">
+          <span>Produtos</span>
+          <strong id="resultsCount">0</strong>
+        </div>
+      </aside>
+
+      <section class="catalog">
+        <div id="productsGrid" class="products-grid"></div>
+        <div id="pagination" class="pagination"></div>
+      </section>
+    </main>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
