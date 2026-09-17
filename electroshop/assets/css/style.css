@@ -1,0 +1,847 @@
+/* =========================================
+   CONFIGURAÇÕES GERAIS
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #111111;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+
+/* =========================================
+   CABEÇALHO
+========================================= */
+
+header {
+    width: 100%;
+    background-color: #000000;
+    border-bottom: 1px solid #292929;
+}
+
+.navbar {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+
+    min-height: 80px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+/* LOGO */
+
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #ff0000;
+}
+
+
+/* MENU */
+
+nav ul {
+    list-style: none;
+
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+nav ul li a {
+    font-size: 16px;
+    font-weight: 500;
+    color: #dddddd;
+
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff0000;
+}
+
+
+/* =========================================
+   BOTÕES
+========================================= */
+
+.botao {
+    display: inline-block;
+
+    padding: 13px 25px;
+
+    background-color: #ff0000;
+    color: #ffffff;
+
+    border-radius: 7px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    border: none;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #cc0000;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   PÁGINA INICIAL
+========================================= */
+
+.inicio {
+    min-height: 600px;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            90deg,
+            #111111 0%,
+            #1b1b1b 100%
+        );
+}
+
+.inicio-conteudo {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.inicio-subtitulo {
+    color: #ff0000;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 15px;
+}
+
+.inicio h1 {
+    max-width: 700px;
+
+    font-size: 58px;
+    line-height: 1.1;
+
+    margin-bottom: 25px;
+
+    color: #ffffff;
+}
+
+.inicio h1 span {
+    color: #ff0000;
+    display: block;
+}
+
+.inicio-texto {
+    max-width: 600px;
+
+    font-size: 18px;
+    color: #cccccc;
+
+    margin-bottom: 30px;
+}
+
+
+/* =========================================
+   CABEÇALHO DOS PRODUTOS
+========================================= */
+
+.produtos-header {
+    padding: 80px 20px 60px;
+
+    background-color: #000000;
+
+    text-align: center;
+}
+
+.produtos-header-conteudo {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.produtos-subtitulo {
+    color: #ff0000;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+}
+
+.produtos-header h1 {
+    font-size: 44px;
+    line-height: 1.2;
+
+    color: #ffffff;
+
+    margin-bottom: 20px;
+}
+
+.produtos-header h1 span {
+    color: #ff0000;
+}
+
+.produtos-header p:last-child {
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    font-size: 17px;
+    color: #cccccc;
+}
+
+
+/* =========================================
+   ÁREA DE PRODUTOS
+========================================= */
+
+.produtos {
+    padding: 70px 0;
+    background-color: #111111;
+}
+
+.produtos-container {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+}
+
+
+/* =========================================
+   CARD DOS PRODUTOS
+========================================= */
+
+.produto-card {
+    background-color: #000000;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    border: 1px solid #292929;
+
+    transition: 0.3s;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.produto-card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 15px 35px rgba(255, 0, 0, 0.15);
+
+    border-color: #ff0000;
+}
+
+
+/* IMAGEM */
+
+.produto-imagem {
+    width: 100%;
+    height: 230px;
+
+    background-color: #1b1b1b;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+}
+
+.produto-imagem img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: 0.3s;
+}
+
+.produto-card:hover .produto-imagem img {
+    transform: scale(1.05);
+}
+
+
+/* INFORMAÇÕES */
+
+.produto-info {
+    padding: 25px;
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+}
+
+.produto-categoria {
+    color: #ff0000;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 7px;
+}
+
+.produto-info h2 {
+    font-size: 22px;
+
+    color: #ffffff;
+
+    margin-bottom: 10px;
+}
+
+.produto-descricao {
+    font-size: 14px;
+
+    color: #bbbbbb;
+
+    line-height: 1.6;
+
+    margin-bottom: 20px;
+}
+
+
+/* PREÇO */
+
+.produto-preco {
+    font-size: 23px;
+    font-weight: 700;
+
+    color: #ffffff;
+
+    margin-top: auto;
+    margin-bottom: 20px;
+}
+
+
+/* =========================================
+   SEÇÕES DE CATEGORIAS
+========================================= */
+
+.categoria-produtos {
+    padding: 70px 0;
+
+    background-color: #111111;
+}
+
+.categoria-produtos:nth-child(even) {
+    background-color: #000000;
+}
+
+.categoria-titulo {
+    width: 90%;
+    max-width: 1200px;
+
+    margin: 0 auto 30px;
+}
+
+.categoria-titulo h2 {
+    font-size: 30px;
+
+    color: #ffffff;
+}
+
+.categoria-titulo h2::after {
+    content: "";
+
+    display: block;
+
+    width: 50px;
+    height: 3px;
+
+    background-color: #ff0000;
+
+    margin-top: 8px;
+}
+
+.categoria-titulo p {
+    font-size: 15px;
+
+    color: #aaaaaa;
+
+    margin-top: 5px;
+}
+
+
+/* =========================================
+   CHAMADA FINAL - PRODUTOS
+========================================= */
+
+.produtos-final {
+    padding: 80px 20px;
+
+    background-color: #000000;
+
+    text-align: center;
+
+    color: #ffffff;
+}
+
+.produtos-final-conteudo {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.produtos-final h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.produtos-final p {
+    font-size: 16px;
+
+    color: #bbbbbb;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   PÁGINA DE CONTATO
+========================================= */
+
+.contato-header {
+    padding: 75px 20px 55px;
+
+    background-color: #000000;
+
+    text-align: center;
+}
+
+.contato-header-conteudo {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contato-subtitulo {
+    color: #ff0000;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+}
+
+.contato-header h1 {
+    font-size: 44px;
+    line-height: 1.2;
+
+    color: #ffffff;
+
+    margin-bottom: 20px;
+}
+
+.contato-header h1 span {
+    color: #ff0000;
+}
+
+.contato-header p:last-child {
+    max-width: 650px;
+
+    margin: 0 auto;
+
+    font-size: 17px;
+
+    color: #cccccc;
+}
+
+
+/* =========================================
+   ÁREA DE CONTATO
+========================================= */
+
+.contato {
+    padding: 70px 0;
+
+    background-color: #111111;
+}
+
+.contato-container {
+    width: 90%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-columns: 1fr 1.2fr;
+
+    gap: 60px;
+}
+
+
+/* INFORMAÇÕES */
+
+.contato-info h2,
+.contato-formulario h2 {
+    font-size: 28px;
+
+    color: #ffffff;
+
+    margin-bottom: 15px;
+}
+
+.contato-info > p {
+    font-size: 15px;
+
+    color: #bbbbbb;
+
+    margin-bottom: 30px;
+}
+
+.contato-item {
+    margin-bottom: 22px;
+}
+
+.contato-item h3 {
+    font-size: 16px;
+
+    color: #ff0000;
+
+    margin-bottom: 3px;
+}
+
+.contato-item p {
+    font-size: 14px;
+
+    color: #bbbbbb;
+}
+
+
+/* =========================================
+   FORMULÁRIO
+========================================= */
+
+.contato-formulario {
+    background-color: #000000;
+
+    padding: 35px;
+
+    border-radius: 12px;
+
+    border: 1px solid #292929;
+}
+
+.campo {
+    margin-bottom: 18px;
+}
+
+.campo label {
+    display: block;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #ffffff;
+
+    margin-bottom: 7px;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+
+    padding: 12px 14px;
+
+    border: 1px solid #444444;
+
+    border-radius: 6px;
+
+    background-color: #111111;
+
+    color: #ffffff;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.campo input::placeholder,
+.campo textarea::placeholder {
+    color: #888888;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: #ff0000;
+
+    box-shadow: 0 0 0 3px rgba(255, 0, 0, 0.10);
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+
+/* =========================================
+   CHAMADA FINAL - CONTATO
+========================================= */
+
+.contato-final {
+    padding: 75px 20px;
+
+    background-color: #000000;
+
+    color: #ffffff;
+
+    text-align: center;
+}
+
+.contato-final-conteudo {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.contato-final h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.contato-final p {
+    font-size: 16px;
+
+    color: #bbbbbb;
+
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   RODAPÉ
+========================================= */
+
+footer {
+    background-color: #000000;
+
+    color: #ffffff;
+
+    padding: 35px 20px;
+
+    text-align: center;
+
+    border-top: 1px solid #292929;
+}
+
+.footer-conteudo {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+footer .logo {
+    color: #ffffff;
+
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 13px;
+
+    color: #999999;
+
+    margin-top: 5px;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+    .inicio h1 {
+        font-size: 46px;
+    }
+
+    .produtos-header h1 {
+        font-size: 38px;
+    }
+
+    .produtos-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contato-container {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+    }
+}
+
+
+/* =========================================
+   CELULAR
+========================================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        min-height: auto;
+
+        padding: 20px 0;
+
+        flex-direction: column;
+
+        gap: 18px;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+
+    nav ul li a {
+        font-size: 14px;
+    }
+
+
+    /* INÍCIO */
+
+    .inicio {
+        min-height: 520px;
+    }
+
+    .inicio h1 {
+        font-size: 38px;
+    }
+
+    .inicio-texto {
+        font-size: 16px;
+    }
+
+
+    /* PRODUTOS */
+
+    .produtos-header {
+        padding: 55px 20px 45px;
+    }
+
+    .produtos-header h1 {
+        font-size: 32px;
+    }
+
+    .produtos-header p:last-child {
+        font-size: 15px;
+    }
+
+    .produtos {
+        padding: 45px 0;
+    }
+
+    .produtos-container {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    .produto-imagem {
+        height: 220px;
+    }
+
+    .produto-info h2 {
+        font-size: 21px;
+    }
+
+    .produto-descricao {
+        font-size: 14px;
+    }
+
+    .produto-preco {
+        font-size: 21px;
+    }
+
+
+    /* CONTATO */
+
+    .contato-header {
+        padding: 55px 20px 45px;
+    }
+
+    .contato-header h1 {
+        font-size: 32px;
+    }
+
+    .contato-header p:last-child {
+        font-size: 15px;
+    }
+
+    .contato {
+        padding: 45px 0;
+    }
+
+    .contato-formulario {
+        padding: 25px 20px;
+    }
+
+
+    /* CHAMADAS FINAIS */
+
+    .produtos-final,
+    .contato-final {
+        padding: 60px 20px;
+    }
+
+    .produtos-final h2,
+    .contato-final h2 {
+        font-size: 27px;
+    }
+
+}
