@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial;
+    background: #f2f2f2;
+}
+
+.titulo {
+    color: blue;
+    text-align: center;
+}
+
+nav {
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: black;
+    margin: 10px;
+    text-decoration: none;
+}
+
+.banner {
+    background: white;
+    padding: 40px;
+    text-align: center;
+}
+
+#descricao {
+    font-size: 20px;
+    margin: 15px;
+}
+
+.produto {
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+}
+
+.paragrafo-simples {
+    color: gray;
+    margin: 10px;
+}
+
+button {
+    background: blue;
+    color: white;
+    padding: 10px;
+    border: none; }
