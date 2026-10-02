@@ -114,3 +114,92 @@ Projeto acadêmico desenvolvido para a SA 01 de HTML.
 
 Deixar o repositório da SA 01 organizado e pronto para o aceite, contendo o README.md, a EAP, o cronograma, os wireframes e a estrutura inicial do projeto.
 
+
+
+----------------------------------------------------------------------------
+
+# Especificações de UI/UX — Tela de Login
+
+## 1. Conceitos de Usabilidade
+
+### Labels vs. Placeholders
+
+A **label** identifica o campo e permanece visível durante o preenchimento. O **placeholder** serve apenas como exemplo ou orientação e não deve substituir a label.
+
+**Exemplo:**
+- Label: `E-mail`
+- Placeholder: `exemplo@email.com`
+
+### Hierarquia Visual
+
+O botão **Primary**, como `Entrar`, terá maior destaque por representar a ação principal.
+
+Ações secundárias, como `Criar conta` e `Esqueci minha senha`, terão menor destaque visual.
+
+## 2. Estados dos Campos
+
+- **Default:** borda neutra e label visível.
+- **Focus:** borda ou outline destacado.
+- **Error:** borda vermelha e mensagem explicativa.
+- **Success:** indicador de preenchimento correto.
+- **Disabled:** aparência reduzida para indicar indisponibilidade.
+
+## 3. Acessibilidade
+
+A interface terá:
+
+- Contraste adequado entre texto e fundo.
+- Referência ao nível **AA da WCAG**.
+- Navegação pela tecla **Tab**.
+- Destaque visual no elemento em foco.
+- Labels associadas aos campos para leitores de tela.
+
+## 4. Design System
+
+### Input
+
+Variantes:
+
+`Default` · `Focus` · `Error` · `Success` · `Disabled`
+
+### Botão
+
+Tipos:
+
+`Primary` · `Secondary/Outline`
+
+Estados:
+
+`Default` · `Hover` · `Disabled`
+
+Os componentes serão organizados utilizando **Auto Layout** no Figma.
+
+## 5. Tela de Login
+
+A tela deverá conter:
+
+- Logo ou nome da aplicação;
+- Campo de e-mail;
+- Campo de senha;
+- Mostrar/ocultar senha;
+- "Lembrar de mim";
+- "Esqueci minha senha";
+- Botão "Entrar";
+- Divisor;
+- Opção de cadastro.
+
+## 6. Protótipo
+
+O protótipo terá interações de **Hover** nos botões e um segundo Frame demonstrando o erro de autenticação:
+
+> **E-mail ou senha inválidos.**
+
+## 7. Entregáveis
+
+- Arquivo `README.md` no projeto `nova-web`;
+- Link do Figma;
+- Biblioteca de componentes;
+- Variantes de Inputs e Botões;
+- Tela de Login em alta fidelidade;
+- Protótipo interativo;
+- Estado de erro de autenticação.
