@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula 15 | Cadastro</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="logo">LM</div>
+        <div>
+            <p class="materia">LINGUAGEM DE MARCAÇÃO</p>
+            <h1>Aula 15 — JavaScript aplicado a Formulários</h1>
+            <p class="subtitulo">Eventos, captura de dados e validação</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="formulario">
+
+            <div class="icone-formulario">✦</div>
+
+            <h2>Crie seu cadastro</h2>
+            <p class="descricao">
+                Preencha os campos abaixo para realizar seu cadastro.
+            </p>
+
+            <!-- Alerta de sucesso -->
+            <div id="mensagem" class="mensagem" role="status"
+                aria-live="polite" hidden></div>
+
+            <!-- Cabeçalho da atividade -->
+            <div class="dados-aluno">
+                <p><strong>Aluno(a):</strong> ____________________</p>
+                <p><strong>Professor(a):</strong> __________________</p>
+                <p><strong>Data:</strong> ____/____/______</p>
+            </div>
+
+            <form id="formCadastro" onsubmit="cadastrar(event)">
+
+                <div class="campo">
+                    <label for="nome">Nome completo</label>
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        placeholder="Digite seu nome completo"
+                        required
+                        minlength="3">
+                </div>
+
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="seuemail@exemplo.com"
+                        required>
+                </div>
+
+                <div class="campo">
+                    <label for="telefone">Telefone</label>
+                    <input
+                        type="tel"
+                        id="telefone"
+                        name="telefone"
+                        placeholder="Digite seu telefone"
+                        required
+                        minlength="8">
+                </div>
+
+                <div class="campo">
+                    <label for="cidade">Cidade</label>
+                    <input
+                        type="text"
+                        id="cidade"
+                        name="cidade"
+                        placeholder="Digite sua cidade"
+                        required
+                        minlength="2">
+                </div>
+
+                <button type="submit" class="btn-cadastrar">
+                    Cadastrar <span>→</span>
+                </button>
+
+            </form>
+
+            <footer>
+                <span class="bolinha"></span>
+                Atividade prática • Formulários Web
+            </footer>
+
+        </section>
+    </main>
+
+</body>
+</html>
